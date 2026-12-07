@@ -1,0 +1,32 @@
+```text
+# ===========================
+# TransitFlow v3.0 Backend
+# ===========================
+
+# Flask Backend
+Flask==3.0.3
+Flask-Cors==5.0.0
+
+# Computer Vision
+opencv-python==4.10.0.84
+Pillow==10.4.0
+
+# AI / YOLO
+ultralytics==8.3.0
+torch>=2.2.0
+torchvision>=0.17.0
+
+# Scientific Computing
+numpy==2.1.1
+pandas==2.2.2
+
+# MySQL Database
+mysql-connector-python==9.0.0
+
+# Utilities
+python-dotenv==1.0.1
+requests==2.32.3
+
+# Optional (Development)
+matplotlib==3.9.2
+```
