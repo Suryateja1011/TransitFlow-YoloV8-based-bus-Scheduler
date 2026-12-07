@@ -1,6 +1,8 @@
 🚍 TransitFlow v3.0
 AI-Driven Smart Bus Allocation and Fleet Management System Using Crowd Density Analysis and Operational Scheduling Constraints
 TransitFlow Dashboard
+<img width="1917" height="866" alt="Screenshot 2026-11-26 103044" src="https://github.com/user-attachments/assets/d0bcc300-085a-4612-b9a5-5e161d8b7d45" />
+
 
 📖 Overview
 TransitFlow v3.0 is an AI-powered Smart Public Transportation Management System that dynamically allocates buses based on real-time passenger demand estimated through computer vision.
